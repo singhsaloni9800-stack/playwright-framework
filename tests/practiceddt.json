@@ -1,0 +1,21 @@
+ [
+  {
+    "firstName": "Saloni",
+    "lastName": "Singh",
+    "mail": "saloni@gmail.com",
+    "gender": "female"
+  },
+  {
+    "firstName": "Anu",
+    "lastName": "Sharma",
+    "mail": "anu@gmail.com",
+    "gender": "female"
+  },
+  {
+    "firstName": "Sakshi",
+    "lastName": "Sinha",
+    "mail": "sakshig@gmail.com",
+    "gender": "female"
+  }
+]
+

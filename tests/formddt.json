@@ -1,0 +1,20 @@
+ [
+  {
+    "name": "Saloni Singh",
+    "email": "saloni@test.com",
+    "currentAddress": "Delhi, India",
+    "permanentAddress": "Noida, India"
+  },
+  {
+    "name": "Rahul Sharma",
+    "email": "rahul@test.com",
+    "currentAddress": "Mumbai, India",
+    "permanentAddress": "Pune, India"
+  },
+  {
+    "name": "Invalid User",
+    "email": "wrongemail",
+    "currentAddress": "Chennai",
+    "permanentAddress": "Bangalore"
+  }
+]

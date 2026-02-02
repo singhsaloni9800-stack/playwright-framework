@@ -1,0 +1,14 @@
+ [
+  {
+    "name": "Saloni Singh",
+    "email": "saloni@test.com",
+    "currentAddress": "Delhi",
+    "permanentAddress": "Noida"
+  },
+  {
+    "name": "Rahul Sharma",
+    "email": "rahul@test.com",
+    "currentAddress": "Mumbai",
+    "permanentAddress": "Pune"
+  }
+]

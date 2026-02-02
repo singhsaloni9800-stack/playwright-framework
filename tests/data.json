@@ -1,0 +1,17 @@
+ [
+  {
+    "username": "smith",
+    "password": "SuperSecretPassword!",
+    "type": "invalid"
+  },
+  {
+    "username": "tomsmith",
+    "password": "wrongpass",
+    "type": "invalid"
+  },
+  {
+    "username": "",
+    "password": "SuperPassword!",
+    "type": "invalid"
+  }
+]
