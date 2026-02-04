@@ -13,7 +13,7 @@ test.describe("DDT POM Test", () => {
       await formpageddt.openPage();
 
       await formpageddt.fillDetails(
-        data.name,
+        data.name, 
         data.email,
         data.currentAddress,
         data.permanentAddress
