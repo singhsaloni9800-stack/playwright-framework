@@ -83,6 +83,8 @@ test('Post a message in Teams channel', async ({ page }) => {
   await page.getByRole('menuitem', { name: 'Polly icon Polly' }).click()
   await page.getByTestId('tab-save-btn').click()
 
+  await page.pause()
+
 
 
 
